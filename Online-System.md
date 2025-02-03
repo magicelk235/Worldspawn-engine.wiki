@@ -1,0 +1,1 @@
+In Worldspawn There is a Online System, You Can either Join Or Host When You Host You will be given a Joining Code, This Code Is used to invite other people to Your World
