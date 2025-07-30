@@ -1,4 +1,5 @@
-`worldspawn/
+`
+worldspawn/
 	save/
 		settings/ #coming soon
 		world name/
