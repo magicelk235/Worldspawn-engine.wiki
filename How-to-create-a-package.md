@@ -22,7 +22,7 @@ dynamic:
 this folder is for storing classes and only classes like entities tiles projectiles players they must inherent from at least data/default/runnable.py and above(aliveObject,npcObject...)
 it works like this
 dynamic/GROUPNAME/
-base.py # very important!! this file is the base object that every other file in the group inherent from it
+base.py # very important!! this file is the base object that every other file in the group inherent from it                                   
 NAME.py ....
 
 important!!!:
