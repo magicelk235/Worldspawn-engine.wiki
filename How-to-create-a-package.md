@@ -23,6 +23,7 @@ this folder is for storing classes and only classes like entities tiles projecti
 it works like this
 dynamic/GROUPNAME/
 base.py # very important!! this file is the base object that every other file in the group inherent from it
+
 NAME.py ....
 
 important!!!:
